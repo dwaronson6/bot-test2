@@ -1,1 +1,2 @@
 # bot-test2
+const AWS_SECRET_KEY = "AKIAIOSFODNN7INVALIDKEY";
